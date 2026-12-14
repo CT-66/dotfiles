@@ -15,6 +15,7 @@
     "editor.cursorBlinking": "smooth",
     "telemetry.enableCrashReporter": false,
     "telemetry.enableTelemetry": false,
+    "editor.acceptSuggestionOnEnter": "off",
     "editor.tabCompletion": "on",
     "editor.snippetSuggestions": "top",
     "files.trimTrailingWhitespace": true,
@@ -291,6 +292,25 @@
     "workbench.editor.editorActionsLocation": "titleBar",
     "breadcrumbs.enabled": false,
     "editor.inlayHints.enabled": "off",
+    "markdown-pdf.chromium.autoDownload": false,
+    "markdown-pdf.headerTemplate": "<div style=\"font-size: 9px; margin-left: 1cm;\"> <span class='title'></span></div> <div style=\"font-size: 9px; margin-left: auto; margin-right: 1cm; \"></div>",
+    "[javascriptreact]": {
+        "editor.defaultFormatter": "esbenp.prettier-vscode"
+    },
+    "[markdown]": {
+        "editor.quickSuggestions": {
+            "other": "on",
+            "comments": "off",
+            "strings": "off"
+        },
+        "editor.wordBasedSuggestions": "matchingDocuments"
+    },
+    "editor.quickSuggestions": {
+        "other": "on",
+        "comments": "off",
+        "strings": "on"
+    },
+    "editor.suggestOnTriggerCharacters": true
 }
 /*
     "[javascript]": {

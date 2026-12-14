@@ -309,6 +309,8 @@ apps=(
     # redemption
     gimagereader-qt
     drawy
+    rocm-smi-lib
+    logrotate
 )
 
 # for app in "${apps[@]}"; do

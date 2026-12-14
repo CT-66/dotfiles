@@ -193,3 +193,5 @@ alias d.="nohup dolphin . >/dev/null 2>&1 &"
 
 alias vimv="EDITOR=nvim vimv"
 alias cls=clear
+alias p=ping
+alias et=exiftool

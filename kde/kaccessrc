@@ -3,3 +3,6 @@ SystemBell=false
 
 [Mouse]
 MKCurve=20
+
+[ScreenReader]
+SystemdManaged=true

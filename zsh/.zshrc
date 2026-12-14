@@ -3,7 +3,8 @@
 # tmux new-window -a
 # pfetch
 # paleofetch
-paleofetch2
+# paleofetch2
+paleofetch2 | lolcat
 # cd $HOME
 
 files=(
