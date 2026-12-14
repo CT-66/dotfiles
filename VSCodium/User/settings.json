@@ -15,7 +15,7 @@
     "editor.cursorBlinking": "smooth",
     "telemetry.enableCrashReporter": false,
     "telemetry.enableTelemetry": false,
-    "editor.acceptSuggestionOnEnter": "off",
+    // "editor.acceptSuggestionOnEnter": "off",
     "editor.tabCompletion": "on",
     "editor.snippetSuggestions": "top",
     "files.trimTrailingWhitespace": true,
