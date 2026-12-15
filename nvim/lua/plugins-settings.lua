@@ -12,8 +12,17 @@ require('lualine').setup {
   sections = {
     lualine_a = {'mode'},
     lualine_b = {'branch'},
-    lualine_c = {'filename'},
-    lualine_x = {'filetype'},
+    lualine_c = {
+            {
+            'filename',
+            symbols = {
+                newfile_status = false,
+                unnamed = '',
+                newfile = '',
+            }
+        }
+},
+    lualine_x = {'progress', 'filetype'},
     lualine_y = {'diagnostics'},
     lualine_z = {}
   },
