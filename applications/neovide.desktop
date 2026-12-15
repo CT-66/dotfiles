@@ -2,7 +2,8 @@
 Categories=Utility;TextEditor;
 Comment[en_US]=No Nonsense Neovim Client in Rust
 Comment=No Nonsense Neovim Client in Rust
-Exec=env NVIM_APPNAME=nvchad neovide %F
+# Exec=env NVIM_APPNAME=nvchad neovide %F
+Exec=env neovide %F
 GenericName[en_US]=
 GenericName=
 Icon=neovide

@@ -311,6 +311,7 @@ apps=(
     drawy
     rocm-smi-lib
     logrotate
+    luciole
 )
 
 # for app in "${apps[@]}"; do
