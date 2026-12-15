@@ -648,7 +648,6 @@
         // "when": "editorTextFocus && resourceExtname == .cpp"
         "when": "resourceExtname == .cpp"
     },
-    // },
     {
         "key": "ctrl+shift+d",
         "command": "workbench.action.tasks.runTask",
@@ -656,5 +655,31 @@
         "when": "resourceExtname == .c"
         // "when": "editorTextFocus && resourceExtname == .c"
     },
-    // }
+    {
+        "key": "ctrl+o",
+        "command": "-extension.vim_ctrl+o",
+        "when": "editorTextFocus && vim.active && vim.use<C-o> && !inDebugRepl"
+    },
+    /////////////
+    // auto close double quotes in md and txt files
+    {
+        "key": "shift+'",
+        "command": "editor.action.insertSnippet",
+        "args": {
+            "snippet": "\"$0\""
+        },
+        "when": "editorTextFocus && vim.mode == 'Insert' && (editorLangId == markdown || editorLangId == plaintext)"
+    },
+    // auto close single quotes in md and txt files
+    // nvm, this is bad. just keep it for double quotes
+    /*
+    {
+        "key": "'",
+        "command": "editor.action.insertSnippet",
+        "args": {
+            "snippet": "'$0'"
+        },
+        "when": "editorTextFocus && vim.mode == 'Insert' && (editorLangId == markdown || editorLangId == plaintext)"
+    }
+    */
 ]

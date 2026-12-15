@@ -261,6 +261,7 @@
     "vim.cursorStylePerMode.visual": "block-outline",
     "vim.cursorStylePerMode.visualblock": "block-outline",
     "vim.cursorStylePerMode.visualline": "block-outline",
+    "vim.highlightedyank.color": "#5e81ac",
     "window.menuBarVisibility": "visible",
     "[python]": {
         "diffEditor.ignoreTrimWhitespace": false,
@@ -313,7 +314,70 @@
         "strings": "on"
     },
     "editor.suggestOnTriggerCharacters": true,
-    "vim.highlightedyank.color": "#5e81ac"
+    "editor.tokenColorCustomizations": {
+        "textMateRules": [
+            {
+                "scope": [
+                    "heading.1.markdown entity.name.section.markdown",
+                    "heading.1.markdown punctuation.definition.heading.markdown"
+                ],
+                "settings": {
+                    "foreground": "#e06c75",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "heading.2.markdown entity.name.section.markdown",
+                    "heading.2.markdown punctuation.definition.heading.markdown"
+                ],
+                "settings": {
+                    "foreground": "#c678dd",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "heading.3.markdown entity.name.section.markdown",
+                    "heading.3.markdown punctuation.definition.heading.markdown"
+                ],
+                "settings": {
+                    "foreground": "#61afef",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "heading.4.markdown entity.name.section.markdown",
+                    "heading.4.markdown punctuation.definition.heading.markdown"
+                ],
+                "settings": {
+                    "foreground": "#56b6c2",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "heading.5.markdown entity.name.section.markdown",
+                    "heading.5.markdown punctuation.definition.heading.markdown"
+                ],
+                "settings": {
+                    "foreground": "#98c379",
+                    "fontStyle": "bold"
+                }
+            },
+            {
+                "scope": [
+                    "heading.6.markdown entity.name.section.markdown",
+                    "heading.6.markdown punctuation.definition.heading.markdown"
+                ],
+                "settings": {
+                    "foreground": "#e5c07b",
+                    "fontStyle": "bold"
+                }
+            }
+        ]
+    }
 }
 /*
     "[javascript]": {
