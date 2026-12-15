@@ -13,7 +13,8 @@ let g:highlightedyank_highlight_duration = 100
 " let g:jedi#use_tabs_not_buffers = 1
 let g:rainbow_active = 1
 " let g:jedi#completions_command = "<C-Space>"
-" let g:jedi#environment_path = "python.exe"
+" let g:jedi#environment_path = "/usr/bin/python3"
+
 " let g:airline_theme='one'
 let g:onedark_termcolors=256
 
