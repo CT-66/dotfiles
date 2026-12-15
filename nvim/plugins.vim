@@ -41,5 +41,6 @@ Plug 'rust-lang/rust.vim'
 Plug 'elkowar/yuck.vim'
 " Plug 'luochen1990/rainbow'
 Plug 'wellle/targets.vim'
+Plug 'easymotion/vim-easymotion'
 
 call plug#end()

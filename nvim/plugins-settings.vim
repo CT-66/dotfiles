@@ -146,3 +146,23 @@ let g:ranger_replace_netrw = 1
 " -----
 " rainbow
  let g:rainbow_active = 1
+
+
+" -----
+" easymotion
+let g:EasyMotion_smartcase = 1
+
+" ',' + [2 chars] -> 2-character easymotion search (similar to vim-sneak)
+map , <Plug>(easymotion-s2)
+
+" ',,' + [any chars] + enter -> unlimited character easymotion search
+map ,, <Plug>(easymotion-sn)
+
+" ',,,' -> instant vimium-like hints for every word
+map ,,, <Plug>(easymotion-bd-w)
+
+hi EasyMotionTarget        guifg=#c678dd guibg=NONE ctermfg=176 ctermbg=NONE gui=bold
+hi EasyMotionTarget2First  guifg=#56b6c2 guibg=NONE ctermfg=73  ctermbg=NONE gui=bold
+hi EasyMotionTarget2Second guifg=#c678dd guibg=NONE ctermfg=176 ctermbg=NONE gui=bold
+hi EasyMotionIncSearch     guifg=#98c379 guibg=NONE ctermfg=114 ctermbg=NONE gui=bold
+hi EasyMotionShade         guifg=#5c6370 guibg=NONE ctermfg=241 ctermbg=NONE
