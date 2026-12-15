@@ -41,8 +41,10 @@ nmap k gk
 
 " nmap <Up> gk
 " nmap <Down> gj
-noremap <up> <nop>
-noremap <down> <nop>
+" noremap <up> <nop>
+" noremap <down> <nop>
+noremap <up> {
+noremap <down> }
 
 nmap pn <esc>o<esc>p
 

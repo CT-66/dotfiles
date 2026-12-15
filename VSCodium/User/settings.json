@@ -312,7 +312,8 @@
         "comments": "off",
         "strings": "on"
     },
-    "editor.suggestOnTriggerCharacters": true
+    "editor.suggestOnTriggerCharacters": true,
+    "vim.highlightedyank.color": "#5e81ac"
 }
 /*
     "[javascript]": {
