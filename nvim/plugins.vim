@@ -40,5 +40,6 @@ Plug 'junegunn/fzf.vim'
 Plug 'rust-lang/rust.vim'
 Plug 'elkowar/yuck.vim'
 " Plug 'luochen1990/rainbow'
+Plug 'wellle/targets.vim'
 
 call plug#end()

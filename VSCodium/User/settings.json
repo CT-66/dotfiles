@@ -163,10 +163,11 @@
     },
     "oneDarkPro.italic": false,
     "oneDarkPro.bold": true,
-    "oneDarkPro.editorTheme": "oneDarkPro",
+    // "oneDarkPro.editorTheme": "oneDarkPro",
+    "oneDarkPro.editorTheme": "One Dark Pro",
     // Vim
     "vim.highlightedyank.enable": true,
-    "vim.leader": " ",
+    "vim.leader": "<space>",
     "vim.searchHighlightTextColor": "#C678DD\t",
     "vim.showmodename": true,
     "vim.useSystemClipboard": true,
@@ -185,6 +186,16 @@
     "vim.ignorecase": true,
     "vim.smartcase": true,
     "vim.timeout": 500,
+    "vim.targets.enable": true,
+    "vim.easymotion": true,
+    "vim.easymotionMarkerBackgroundColor": "#c678dd26",
+    "vim.easymotionMarkerForegroundColorOneChar": "#c678dd",
+    "vim.easymotionMarkerForegroundColorTwoCharFirst": "#56b6c2",
+    // "vim.easymotionMarkerForegroundColorTwoCharFirst": "#98c379",
+    "vim.easymotionMarkerForegroundColorTwoCharSecond": "#c678dd",
+    "vim.easymotionIncSearchForegroundColor": "#98c379",
+    "vim.easymotionDimColor": "#5c6370",
+    "vim.easymotionDimBackground": true,
     "vim.normalModeKeyBindingsNonRecursive": [
         {
             "before": [
@@ -192,6 +203,87 @@
             ],
             "commands": [
                 ":nohl"
+            ]
+        },
+        // easymotion (normal mode)
+        {
+            // ',' + [2 chars] -> 2-character easymotion search (similar to vim-sneak)
+            "before": [
+                ","
+            ],
+            "after": [
+                "<leader>",
+                "<leader>",
+                "2",
+                "s"
+            ]
+        },
+        {
+            // ',,' + [any chars] + enter -> unlimited character easymotion search
+            "before": [
+                ",",
+                ","
+            ],
+            "after": [
+                "<leader>",
+                "<leader>",
+                "/"
+            ]
+        },
+        {
+            // ',,,' -> instant vimium-like hints for every word
+            "before": [
+                ",",
+                ",",
+                ","
+            ],
+            "after": [
+                "<leader>",
+                "<leader>",
+                "<leader>",
+                "b",
+                "d",
+                "w"
+            ]
+        }
+    ],
+    "vim.visualModeKeyBindingsNonRecursive": [
+        // easymotion (visual mode)
+        {
+            "before": [
+                ","
+            ],
+            "after": [
+                "<leader>",
+                "<leader>",
+                "2",
+                "s"
+            ]
+        },
+        {
+            "before": [
+                ",",
+                ","
+            ],
+            "after": [
+                "<leader>",
+                "<leader>",
+                "/"
+            ]
+        },
+        {
+            "before": [
+                ",",
+                ",",
+                ","
+            ],
+            "after": [
+                "<leader>",
+                "<leader>",
+                "<leader>",
+                "b",
+                "d",
+                "w"
             ]
         }
     ],
@@ -377,7 +469,7 @@
                 }
             }
         ]
-    }
+    },
 }
 /*
     "[javascript]": {
