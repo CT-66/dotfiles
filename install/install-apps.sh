@@ -312,6 +312,12 @@ apps=(
     rocm-smi-lib
     logrotate
     luciole
+    typescript-language-server
+    typescript
+    vscode-html-languageserver
+    vscode-css-languageserver
+    pyright
+    bash-language-server
 )
 
 # for app in "${apps[@]}"; do

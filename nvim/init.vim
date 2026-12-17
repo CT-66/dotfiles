@@ -152,12 +152,13 @@ autocmd InsertLeave * :set relativenumber
 au! BufEnter *.md setlocal foldexpr=MarkdownLevel()
 au! BufEnter *.md setlocal foldmethod=expr
 
-" format python file on save
-" autocmd FileType python BufWritePre :Black
-" autocmd BufWritePre *.py Black
+" auto format on save
+augroup LspAutoFormat
+  autocmd!
+  autocmd BufWritePre * lua vim.lsp.buf.format({ async = false })
+augroup END
 
-" format rust file on save
-let g:rustfmt_autosave = 1
+command! Format lua vim.lsp.buf.format({ async = true })
 
 " -----
 

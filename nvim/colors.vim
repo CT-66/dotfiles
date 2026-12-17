@@ -2,6 +2,13 @@
 " colorscheme onedark
 colorscheme tokyonight
 
+highlight YankHighlight guibg=#5a4a78
+
+augroup YankHighlight
+  autocmd!
+  autocmd TextYankPost * silent! lua vim.highlight.on_yank({ higroup = 'YankHighlight', timeout = 200 })
+augroup END
+
 " highlight Visual guibg=#434C5E gui=bold
 " highlight Search guifg=#C678DD guibg=#4C566A gui=bold
 " highlight TabLineSel guifg=#282C34 guibg=#61AFEF gui=bold

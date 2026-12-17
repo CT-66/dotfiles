@@ -88,14 +88,30 @@ require("toggleterm").setup {
 
 -- blink.cmp
 require('blink.cmp').setup({
-  keymap = { preset = 'super-tab' },
+  -- keymap = { preset = 'super-tab' },
 
   appearance = {
     nerd_font_variant = 'mono'
   },
 
   completion = {
-    documentation = { auto_show = false }
+  --   documentation = { auto_show = false }
+    list = {
+      selection = {
+        preselect = false, -- Don't highlight the first item until you press Tab
+        auto_insert = false, -- Don't insert text into the file while traversing
+      },
+    },
+  },
+
+
+  keymap = {
+    preset = 'none',
+    ['<Tab>'] = { 'select_next', 'fallback' },
+    ['<S-Tab>'] = { 'select_prev', 'fallback' },
+    ['<Down>'] = { 'select_next', 'fallback' },
+    ['<Up>'] = { 'select_prev', 'fallback' },
+    ['<CR>'] = { 'accept', 'fallback' },
   },
 
   sources = {
@@ -106,12 +122,16 @@ require('blink.cmp').setup({
     implementation = "prefer_rust_with_warning"
   },
  vim.lsp.enable({
-     'html',
-     'cssls',
-     'ts_ls',
-     'pyright',
+      'clangd',
+      'ts_ls',
+      'html',
+      'cssls',
+      'pyright',
+      'bashls',
    })
 })
+
+require("nvim-autopairs").setup {}
 
 -- indent-blankline.nvim
 -- require("indent_blankline").setup {

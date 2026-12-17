@@ -174,7 +174,6 @@
     "keyboard.dispatch": "keyCode",
     "vim.vimrc.enable": true,
     "vim.vimrc.path": "~/Dotfiles/VSCodium/User/vscode-vim.vim",
-    "vim.highlightedyank.duration": 100,
     "vim.matchpairs": "(:),{:},[:],':',\":\",<:>",
     "vim.shell": "zsh",
     "vim.showMarksInGutter": true,

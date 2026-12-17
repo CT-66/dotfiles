@@ -6,7 +6,7 @@ nnoremap <C-p> <cmd>Telescope find_files<cr>
 
 " -----
 " highlighted yank
-let g:highlightedyank_highlight_duration = 100
+" let g:highlightedyank_highlight_duration = 100
 
 " -----
 " jedi
@@ -214,10 +214,19 @@ function! s:DetectLeetcodeFiletype() abort
 endfunction
 
 if exists('g:started_by_firenvim')
+    set guifont=JetBrainsMono\ Nerd\ Font:h12
     augroup FirenvimSize
         autocmd!
         autocmd UIEnter * call timer_start(50, {-> execute('if &lines < 10 | set lines=10 | endif')})
     augroup END
+
+    " Increase/decrease height by 5 lines
+    nnoremap <silent> <S-Up> :let &lines += 5<CR>
+    nnoremap <silent> <S-Down> :let &lines -= 5<CR>
+
+    " Increase/decrease width by 10 columns
+    nnoremap <silent> <S-Right> :let &columns += 10<CR>
+    nnoremap <silent> <S-Left> :let &columns -= 10<CR>
 
     augroup FirenvimLeetcode
         autocmd!

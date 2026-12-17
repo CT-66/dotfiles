@@ -145,12 +145,15 @@ nnoremap <C-L> <C-W><C-L>
 set splitbelow
 set splitright
 
-" resize splits
-nnoremap <S-left> :vertical resize -5<cr>
-nnoremap <S-right> :vertical resize +5<cr>
-nnoremap <S-up> :resize +5<cr>
-nnoremap <S-down> :resize -5<cr>
-nnoremap = <C-w>=
+
+if !exists('g:started_by_firenvim')
+    " resize splits
+    nnoremap <S-left> :vertical resize -5<cr>
+    nnoremap <S-right> :vertical resize +5<cr>
+    nnoremap <S-up> :resize +5<cr>
+    nnoremap <S-down> :resize -5<cr>
+    nnoremap = <C-w>=
+endif
 
 " paste in command mode
 cnoremap <C-v> <C-r>+
