@@ -2,10 +2,21 @@
 set fish_greeting
 set TERM "xterm-256color"
 
-echo "><(((\">"
+# echo "><(((\">"
+echo "
+|\   \\\\__     "(set_color blue)"o"(set_color normal)"
+| \_/    o \    "(set_color blue)"o"(set_color normal)"
+> _   (( <_  "(set_color blue)"oo"(set_color normal)"
+| / \__+___/
+|/     |/
+"
 
 # vim mode
-fish_vi_key_bindings
+set -g fish_key_bindings fish_vi_key_bindings
+
+# bind -M insert ctrl-w backward-kill-bigword
+bind -M insert ctrl-backspace backward-kill-bigword
+bind -M insert ctrl-h backward-kill-bigword
 
 # vim mode cursor
 function fish_mode_prompt

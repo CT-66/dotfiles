@@ -7,11 +7,11 @@ Plug 'folke/tokyonight.nvim'
 
 " Plug 'mg979/vim-visual-multi', {'branch': 'master'}
 Plug 'tpope/vim-commentary'
-Plug 'neoclide/coc.nvim', {'branch': 'release'}
+" Plug 'neoclide/coc.nvim', {'branch': 'release'}
 " Plug 'davidhalter/jedi-vim'
 Plug 'hoob3rt/lualine.nvim'
 Plug 'machakann/vim-highlightedyank'
-Plug 'sheerun/vim-polyglot'
+" Plug 'sheerun/vim-polyglot'
 Plug 'lukas-reineke/indent-blankline.nvim'
 Plug 'ntpeters/vim-better-whitespace'
 Plug 'vim-scripts/matchit.zip'
@@ -43,5 +43,7 @@ Plug 'elkowar/yuck.vim'
 Plug 'wellle/targets.vim'
 Plug 'easymotion/vim-easymotion'
 Plug 'glacambre/firenvim', { 'do': { _ -> firenvim#install(0) } }
+Plug 'neovim/nvim-lspconfig'
+Plug 'saghen/blink.cmp', { 'tag': 'v1.*' }
 
 call plug#end()

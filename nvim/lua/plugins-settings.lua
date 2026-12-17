@@ -86,6 +86,33 @@ require("toggleterm").setup {
 
 }
 
+-- blink.cmp
+require('blink.cmp').setup({
+  keymap = { preset = 'super-tab' },
+
+  appearance = {
+    nerd_font_variant = 'mono'
+  },
+
+  completion = {
+    documentation = { auto_show = false }
+  },
+
+  sources = {
+    default = { 'lsp', 'path', 'snippets', 'buffer' },
+  },
+
+  fuzzy = {
+    implementation = "prefer_rust_with_warning"
+  },
+ vim.lsp.enable({
+     'html',
+     'cssls',
+     'ts_ls',
+     'pyright',
+   })
+})
+
 -- indent-blankline.nvim
 -- require("indent_blankline").setup {
 

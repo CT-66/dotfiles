@@ -106,21 +106,21 @@ nnoremap g# g#zz
 " nnoremap } }zz
 
 " splits
-nnoremap <C-H> <C-W><C-H>
-nnoremap <C-J> <C-W><C-J>
-nnoremap <C-K> <C-W><C-K>
-nnoremap <C-L> <C-W><C-L>
+" nnoremap <C-H> <C-W><C-H>
+" nnoremap <C-J> <C-W><C-J>
+" nnoremap <C-K> <C-W><C-K>
+" nnoremap <C-L> <C-W><C-L>
 
 " Open new split panes to right and bottom
 set splitbelow
 set splitright
 
 " resize splits
-nnoremap <S-left> :vertical resize -5<cr>
-nnoremap <S-right> :vertical resize +5<cr>
-nnoremap <S-up> :resize +5<cr>
-nnoremap <S-down> :resize -5<cr>
-nnoremap = <C-w>=
+" nnoremap <S-left> :vertical resize -5<cr>
+" nnoremap <S-right> :vertical resize +5<cr>
+" nnoremap <S-up> :resize +5<cr>
+" nnoremap <S-down> :resize -5<cr>
+" nnoremap = <C-w>=
 
 " paste in command mode
 cnoremap <C-v> <C-r>+

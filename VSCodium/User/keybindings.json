@@ -98,6 +98,10 @@
         "command": "workbench.action.terminal.toggleTerminal"
     },
     {
+        "key": "ctrl+alt+`",
+        "command": "workbench.action.terminal.toggleTerminal"
+    },
+    {
         "key": "escape",
         "command": "workbench.action.closePanel",
         "when": "panelFocus"
@@ -682,4 +686,83 @@
         "when": "editorTextFocus && vim.mode == 'Insert' && (editorLangId == markdown || editorLangId == plaintext)"
     }
     */
+    // Vim splits navigation
+    {
+        "key": "ctrl+h",
+        "command": "workbench.action.focusLeftGroup",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "ctrl+h",
+        "command": "workbench.action.focusSideBar",
+        "when": "editorTextFocus && vim.mode == 'Normal' && activeEditorGroupIndex == 1"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "workbench.action.focusRightGroup",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "ctrl+l",
+        "command": "workbench.action.terminal.focus",
+        "when": "editorTextFocus && vim.mode == 'Normal' && activeEditorGroupLast && panelVisible"
+    },
+    {
+        "key": "ctrl+k",
+        "command": "workbench.action.focusAboveGroup",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+    {
+        "key": "ctrl+j",
+        "command": "workbench.action.focusBelowGroup",
+        "when": "editorTextFocus && vim.mode == 'Normal'"
+    },
+    // misc stuff to make splits "integrate" with the sidebar and terminal
+    // Jump back from Left Sidebar to Editor
+    {
+        "key": "ctrl+l",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "sideBarFocus"
+    },
+    // Jump up from Integrated Terminal to Editor
+    {
+        "key": "ctrl+h",
+        "command": "workbench.action.focusActiveEditorGroup",
+        "when": "terminalFocus"
+    },
+    {
+        "key": "ctrl+h",
+        "command": "-editor.action.startFindReplaceAction",
+        // "when": "sideBarFocus" // removing this line stop this action from NOT working (which is not desired)
+    },
+    {
+        "key": "ctrl+\\",
+        "command": "-workbench.action.splitEditor"
+    },
+    // splits resizing
+    {
+        "key": "shift+up",
+        "command": "workbench.action.increaseViewHeight",
+        "when": "vim.active && vim.mode == 'Normal'"
+    },
+    {
+        "key": "shift+down",
+        "command": "workbench.action.decreaseViewHeight",
+        "when": "vim.active && vim.mode == 'Normal'"
+    },
+    {
+        "key": "shift+left",
+        "command": "workbench.action.decreaseViewWidth",
+        "when": "vim.active && vim.mode == 'Normal'"
+    },
+    {
+        "key": "shift+right",
+        "command": "workbench.action.increaseViewWidth",
+        "when": "vim.active && vim.mode == 'Normal'"
+    },
+    {
+        "key": "shift+=",
+        "command": "workbench.action.evenEditorWidths",
+        "when": "editorTextFocus && vim.active && vim.mode == 'Normal'"
+    }
 ]
