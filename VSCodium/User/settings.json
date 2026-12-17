@@ -469,6 +469,7 @@
             }
         ]
     },
+    "vim.highlightedyank.duration": 220,
 }
 /*
     "[javascript]": {
