@@ -29,6 +29,18 @@ require('lualine').setup {
   extensions = {}
 }
 
+
+-- hide filename in firenvim
+if vim.g.started_by_firenvim == true then
+    require("lualine").setup({
+        sections = {
+            lualine_c = {},
+            lualine_x = {},
+            lualine_y = {},
+        },
+    })
+end
+
 -- neoscroll --
 
 require('neoscroll').setup({--

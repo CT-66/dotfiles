@@ -166,3 +166,66 @@ hi EasyMotionTarget2First  guifg=#56b6c2 guibg=NONE ctermfg=73  ctermbg=NONE gui
 hi EasyMotionTarget2Second guifg=#c678dd guibg=NONE ctermfg=176 ctermbg=NONE gui=bold
 hi EasyMotionIncSearch     guifg=#98c379 guibg=NONE ctermfg=114 ctermbg=NONE gui=bold
 hi EasyMotionShade         guifg=#5c6370 guibg=NONE ctermfg=241 ctermbg=NONE
+
+" -----
+" firenvim
+let g:firenvim_config = {
+    \ 'globalSettings': { 'alt': 'all' },
+    \ 'localSettings': {
+        \ '.*': {
+            \ 'cmdline': 'neovim',
+            \ 'content': 'text',
+            \ 'priority': 0,
+            \ 'selector': 'textarea',
+            \ 'takeover': 'never',
+        \ },
+        \ 'https?://discord\.com/.*': {
+            \ 'cmdline': 'neovim',
+            \ 'content': 'text',
+            \ 'priority': 1,
+            \ 'selector': 'div[role="textbox"]',
+            \ 'takeover': 'never',
+        \ }
+    \ }
+\ }
+
+" auto set filetype on leetcode
+function! s:DetectLeetcodeFiletype() abort
+    let l:raw_lines = getline(1, '$')
+    let l:filtered = filter(copy(l:raw_lines), {_, line -> line !~# '^\s*\(#\|//\|/\*\|\*\)'})
+    let l:code = join(l:filtered, "\n")
+    if l:code =~# 'class Solution:\|def \w\+('
+        setlocal filetype=python
+    elseif l:code =~# 'class Solution\s*{\|#include\|public:'
+        setlocal filetype=cpp
+    elseif l:code =~# 'public class Solution\|public \w\+ \w\+('
+        setlocal filetype=java
+    elseif l:code =~# 'func \w\+('
+        setlocal filetype=go
+    elseif l:code =~# 'impl Solution\|pub fn '
+        setlocal filetype=rust
+    elseif l:code =~# ': number\|: string\|: boolean'
+        setlocal filetype=typescript
+    elseif l:code =~# 'function\s\|var \w\+ = function'
+        setlocal filetype=javascript
+    elseif l:code =~? 'sql\|query'
+        setlocal filetype=sql
+    endif
+endfunction
+
+if exists('g:started_by_firenvim')
+    augroup FirenvimSize
+        autocmd!
+        autocmd UIEnter * call timer_start(50, {-> execute('if &lines < 10 | set lines=10 | endif')})
+    augroup END
+
+    augroup FirenvimLeetcode
+        autocmd!
+        autocmd BufEnter *leetcode* call s:DetectLeetcodeFiletype()
+    augroup END
+
+    augroup FirenvimFolds
+        autocmd!
+        autocmd BufEnter * setlocal nofoldenable
+    augroup END
+endif

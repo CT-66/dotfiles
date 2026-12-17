@@ -1,0 +1,7 @@
+[Desktop Entry]
+Exec=neru idle
+Name=Neru Idle
+NoDisplay=true
+StartupNotify=false
+Type=Application
+X-KDE-GlobalAccel-CommandShortcut=true

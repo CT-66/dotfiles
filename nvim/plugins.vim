@@ -42,5 +42,6 @@ Plug 'elkowar/yuck.vim'
 " Plug 'luochen1990/rainbow'
 Plug 'wellle/targets.vim'
 Plug 'easymotion/vim-easymotion'
+Plug 'glacambre/firenvim', { 'do': { _ -> firenvim#install(0) } }
 
 call plug#end()
