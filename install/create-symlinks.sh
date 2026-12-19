@@ -63,6 +63,8 @@ dirs=(
     wireplumber
     kitty
     Redemption
+    luciole
+    neru
 )
 
  if [ -d ~/.config ]; then

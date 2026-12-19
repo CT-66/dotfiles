@@ -318,6 +318,7 @@ apps=(
     vscode-css-languageserver
     pyright
     bash-language-server
+    # neru
 )
 
 # for app in "${apps[@]}"; do

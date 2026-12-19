@@ -289,7 +289,9 @@
     "vim.handleKeys": {
         "<C-n>": false,
         "<C-a>": false,
-        "<C-q>": false
+        "<C-q>": false,
+        "<C-x>": false,
+        "<C-c>": false,
     },
     "files.associations": {
         "*.json": "jsonc"
