@@ -136,6 +136,11 @@ nnoremap g# g#zz
 " nnoremap } }zz
 
 " splits
+" creation
+nnoremap \| :vsplit<CR>
+nnoremap _ :split<CR>
+
+" navigation
 nnoremap <C-H> <C-W><C-H>
 nnoremap <C-J> <C-W><C-J>
 nnoremap <C-K> <C-W><C-K>

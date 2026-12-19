@@ -699,6 +699,11 @@
         "when": "terminalTextSelectedInFocused || terminalFocus && terminalHasBeenCreated && terminalTextSelected || terminalFocus && terminalProcessSupported && terminalTextSelected || terminalFocus && terminalTextSelected && terminalTextSelectedInFocused || terminalHasBeenCreated && terminalTextSelected && terminalTextSelectedInFocused || terminalProcessSupported && terminalTextSelected && terminalTextSelectedInFocused"
     },
     {
+        "key": "alt+v",
+        "command": "workbench.action.terminal.paste",
+        "when": "terminalFocus && terminalHasBeenCreated"
+    },
+    {
         "key": "ctrl+shift+c",
         "command": "-workbench.action.terminal.copySelection",
         "when": "terminalTextSelectedInFocused || terminalFocus && terminalHasBeenCreated && terminalTextSelected || terminalFocus && terminalProcessSupported && terminalTextSelected || terminalFocus && terminalTextSelected && terminalTextSelectedInFocused || terminalHasBeenCreated && terminalTextSelected && terminalTextSelectedInFocused || terminalProcessSupported && terminalTextSelected && terminalTextSelectedInFocused"
@@ -828,6 +833,24 @@
     {
         "key": "shift+=",
         "command": "workbench.action.evenEditorWidths",
+        "when": "editorTextFocus && vim.active && vim.mode == 'Normal'"
+    },
+    {
+        "key": "alt+shift+\\",
+        "command": "workbench.action.splitEditorRight"
+    },
+    {
+        "key": "alt+shift+-",
+        "command": "workbench.action.splitEditorDown"
+    },
+    {
+        "key": "shift+\\",
+        "command": "workbench.action.splitEditor",
+        "when": "editorTextFocus && vim.active && vim.mode == 'Normal'"
+    },
+    {
+        "key": "shift+-",
+        "command": "workbench.action.splitEditorDown",
         "when": "editorTextFocus && vim.active && vim.mode == 'Normal'"
     }
 ]
