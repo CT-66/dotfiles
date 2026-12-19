@@ -75,7 +75,7 @@ vim.g.bufferline = {
 
 -- toggleterm.nvim
 require("toggleterm").setup {
-    open_mapping = [[<c-\>]],
+    open_mapping = {[[<c-\>]],[[<c-`>]]},
     direction = 'vertical',
     size = 50,
     border = 'curved',
@@ -132,9 +132,3 @@ require('blink.cmp').setup({
 })
 
 require("nvim-autopairs").setup {}
-
--- indent-blankline.nvim
--- require("indent_blankline").setup {
-
--- }
-require("ibl").setup()

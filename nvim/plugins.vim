@@ -8,7 +8,6 @@ Plug 'folke/tokyonight.nvim'
 Plug 'tpope/vim-commentary'
 Plug 'hoob3rt/lualine.nvim'
 " Plug 'machakann/vim-highlightedyank'
-Plug 'lukas-reineke/indent-blankline.nvim'
 Plug 'ntpeters/vim-better-whitespace'
 Plug 'rrethy/vim-hexokinase', { 'do': 'make hexokinase' }
 Plug 'tpope/vim-surround'

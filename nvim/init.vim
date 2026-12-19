@@ -51,6 +51,7 @@ set title
 set confirm
 set foldcolumn=1
 set foldmethod=indent
+set foldlevelstart=99
 
 set cursorline
 
