@@ -204,3 +204,4 @@ nnoremap <C-q> :call ToggleTransparentBackground()<cr>
 
 " ctrl+backspace
 inoremap <C-BS> <C-w>
+cnoremap <C-BS> <C-w>
