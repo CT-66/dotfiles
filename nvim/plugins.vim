@@ -13,7 +13,7 @@ Plug 'rrethy/vim-hexokinase', { 'do': 'make hexokinase' }
 Plug 'tpope/vim-surround'
 Plug 'airblade/vim-matchquote'
 Plug 'karb94/neoscroll.nvim'
-Plug 'kyazdani42/nvim-web-devicons'
+Plug 'nvim-tree/nvim-web-devicons'
 Plug 'nvim-lua/plenary.nvim'
 Plug 'nvim-telescope/telescope.nvim'
 Plug 'tpope/vim-eunuch'
@@ -29,5 +29,6 @@ Plug 'glacambre/firenvim', { 'do': { _ -> firenvim#install(0) } }
 Plug 'neovim/nvim-lspconfig'
 Plug 'saghen/blink.cmp', { 'tag': 'v1.*' }
 Plug 'windwp/nvim-autopairs'
+Plug 'chentoast/marks.nvim'
 
 call plug#end()

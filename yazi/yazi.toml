@@ -1,0 +1,45 @@
+[mgr]
+# Widens the right-hand preview pane (parent : current : preview)
+# ratio = [1, 2, 4]
+ratio = [2, 4, 4]
+# linemode="size"
+linemode="detailed"
+show_hidden    = false
+show_symlink   = true
+
+[preview]
+# Increases the maximum pixel dimensions Yazi renders for images (default is 600x900)
+max_width  = 2400
+max_height = 2400
+wrap= "yes"
+
+[input]
+cursor_blink = true
+cd_origin = "center"
+create_origin = "center"
+rename_origin = "hovered"
+filter_origin = "center"
+find_origin = "center"
+search_origin = "center"
+shell_origin = "center"
+
+[plugin]
+prepend_previewers = [
+    { mime = "audio/*",   run = "exifaudio"}, 
+    { mime = "*executable*",   run = "exiftool" },
+    { url = "*.csv", run = "rich-preview"},
+    { url = "*.md", run = "rich-preview" },
+    { url = "*.rst", run = "rich-preview"}, 
+    { url = "*.ipynb", run = "rich-preview"},
+    { url = "*.json", run = "rich-preview"},
+]
+
+[[plugin.prepend_fetchers]]
+url   = "*"
+run   = "git"
+group = "git"
+
+[[plugin.prepend_fetchers]]
+url   = "*/"
+run   = "git"
+group = "git"

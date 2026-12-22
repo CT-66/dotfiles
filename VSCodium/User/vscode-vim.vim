@@ -34,10 +34,10 @@ nnoremap S "_S
 
 nnoremap Y y$
 
+" disabled because it breaks preserving the column position when passing newlines
+" `noremap <expr> j v:count ? 'j' : 'gj'` and `noremap <expr> k v:count ? 'k' : 'gk'` would've been good but they aren't supported in vscodevim :( 
 " nmap j gj
 " nmap k gk
-nmap j gj
-nmap k gk
 
 " nmap <Up> gk
 " nmap <Down> gj

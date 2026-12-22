@@ -56,22 +56,6 @@ require('neoscroll').setup({--
     post_hook = nil,              -- Function to run after the scrolling animation ends
 })
 
--- barbar.nvim --
-
--- alt+x -> close buffer
-vim.g.bufferline = {
-    animation = false,
-    auto_hide = false,
-    tabpages = false,
-    clickable = true,
-    icons = 'both',
-    icon_separator_active = '',
-    icon_separator_inactive = '',
-    icon_close_tab = '',
-    icon_close_tab_modified = '●',
-
-}
-
 
 -- toggleterm.nvim
 require("toggleterm").setup {
@@ -131,4 +115,18 @@ require('blink.cmp').setup({
    })
 })
 
-require("nvim-autopairs").setup {}
+-- telescope
+local actions = require("telescope.actions")
+
+require("telescope").setup({
+    defaults = {
+        mappings = {
+            i = {
+                ["<esc>"] = actions.close,
+            },
+        },
+    },
+})
+
+require('nvim-autopairs').setup {}
+require('marks').setup()

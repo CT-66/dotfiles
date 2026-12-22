@@ -138,19 +138,23 @@ zle -N down-line-or-beginning-search
 [[ -n "${key[Up]}"   ]] && bindkey -- "${key[Up]}"   up-line-or-beginning-search
 [[ -n "${key[Down]}" ]] && bindkey -- "${key[Down]}" down-line-or-beginning-search
 
-# open ranger in current directory
-_ () {
-    ranger --choosedir=$HOME/.cache/.rangerdir; LASTDIR=`\cat $HOME/.cache/.rangerdir`; cd $LASTDIR
-}
-
 # # exit the shell and return to ranger (to be used after pressing `S` in ranger)
 # __ () {
 #     exit
 # }
 
 # open ranger in current directory
-_ () {
+ranger_cd () {
     ranger --choosedir=$HOME/.cache/.rangerdir; LASTDIR=`\cat $HOME/.cache/.rangerdir`; cd $LASTDIR
+}
+
+# open yazi in current directory
+function _() {
+	local tmp cwd; tmp="$(mktemp -t "yazi-cwd.XXXXXX")"
+	command yazi "$@" --cwd-file="$tmp"
+	IFS= read -r -d '' cwd < "$tmp"
+	[ "$cwd" != "$PWD" ] && [ -d "$cwd" ] && builtin cd -- "$cwd" || builtin true
+	command rm -f -- "$tmp"
 }
 
 # open lf in current directory
@@ -164,7 +168,7 @@ lf_cd () {
     fi
 }
 
-bindkey -s '^[f' '_\n' # alt+f -> ranger
+bindkey -s '^[f' '_\n' # alt+f -> yazi
 bindkey -s '^[z' '__\n' # alt+z -> exit the shell inside ranger
 bindkey -s '^[^F' 'lf_cd\n' # ctrl+alt+f -> lf
 
@@ -278,11 +282,23 @@ function widget::cut-selection() {
 }
 
 # paste clipboard contents
+# zle -N widget::paste
+# function widget::paste() {
+#     ((REGION_ACTIVE)) && zle kill-region
+#     RBUFFER="$(xclip -sel clip -o)${RBUFFER}"
+#     CURSOR=$(( CURSOR + $(echo -n "$(xclip -sel clip -o)" | wc -m | bc) ))
+# }
 zle -N widget::paste
 function widget::paste() {
     ((REGION_ACTIVE)) && zle kill-region
-    RBUFFER="$(xclip -sel clip -o)${RBUFFER}"
-    CURSOR=$(( CURSOR + $(echo -n "$(xclip -sel clip -o)" | wc -m | bc) ))
+    local clip
+    if [[ -n "$WAYLAND_DISPLAY" ]]; then
+        clip="$(wl-paste --no-newline 2>/dev/null)"
+    else
+        clip="$(xclip -sel clip -o 2>/dev/null)"
+    fi
+    RBUFFER="${clip}${RBUFFER}"
+    CURSOR=$(( CURSOR + ${#clip} ))
 }
 
 # select entire prompt

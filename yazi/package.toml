@@ -1,0 +1,124 @@
+[[plugin.deps]]
+use = "yazi-rs/plugins:full-border"
+rev = "67cefda"
+hash = "17ebde15c4349f90aedbc45984b98db2"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:smart-enter"
+rev = "67cefda"
+hash = "187cc58ba7ac3befd49c342129e6f1b6"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:toggle-pane"
+rev = "67cefda"
+hash = "5b2fbef7d1513ce38ff72623a071a5e"
+
+[[plugin.deps]]
+use = "Sonico98/exifaudio"
+rev = "4506f9d"
+hash = "4761fffb60a12d37096c34a356380cdf"
+
+[[plugin.deps]]
+use = "AleMenon/exiftool"
+rev = "4c35573"
+hash = "44ef03e4d7151fa4094dd6b87a553033"
+
+[[plugin.deps]]
+use = "AnirudhG07/rich-preview"
+rev = "02597c4"
+hash = "33982a6e2d6df07619a2a0fc163a0950"
+
+[[plugin.deps]]
+use = "MasouShizuka/close-and-restore-tab"
+rev = "b2153bc"
+hash = "1493e40f8f4f222c9ecb24cf85ccabd2"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:jump-to-char"
+rev = "67cefda"
+hash = "7a56c8db733207efcf64d1fe6061c33b"
+
+[[plugin.deps]]
+use = "KKV9/compress"
+rev = "80e5268"
+hash = "868db729374b97871bc30b96d0e9061f"
+
+[[plugin.deps]]
+use = "ZimCodes/lin-decompress"
+rev = "f974efc"
+hash = "e4f0d667cee7d68f227ade2bf52d6b1c"
+
+[[plugin.deps]]
+use = "skylightlim/omniconvert"
+rev = "98f2555"
+hash = "fddcd13831c734521e22e6c83214b6f6"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:vcs-files"
+rev = "67cefda"
+hash = "4f2a05edce73aef2bceb2ee2c134c8f2"
+
+[[plugin.deps]]
+use = "yazi-rs/plugins:git"
+rev = "67cefda"
+hash = "347cc6b190eb0c2fd60513cc7ae37412"
+
+[[plugin.deps]]
+use = "WhoSowSee/glyphmark"
+rev = "3fc6b0e"
+hash = "3f36955f9f8c5c20489fcf79830ae4d3"
+
+[[plugin.deps]]
+use = "Ape/simple-status"
+rev = "d0da104"
+hash = "68603fdd1dcaf415227e2c77a9317947"
+
+[[plugin.deps]]
+use = "shafayetejaman/sduf"
+rev = "f43ba4a"
+hash = "5f9b8fcd37fc225437a213c9674a0ffa"
+
+[[plugin.deps]]
+use = "CT-66/sduf"
+rev = "a6562eb"
+hash = "9d6e7b615e2b0581392b6c3714cf9857"
+
+[[plugin.deps]]
+use = "drekunia/detailed"
+rev = "f73e72d"
+hash = "d5438aa43731cf25b606fd77c1d7f1f"
+
+[[plugin.deps]]
+use = "CT-66/detailed"
+rev = "fac3037"
+hash = "3f16e00a880594846f2e612adc398db5"
+
+[[plugin.deps]]
+use = "imsi32/yatline"
+rev = "dc44b73"
+hash = "fa488655544e367e5439a9748d28519e"
+
+[[flavor.deps]]
+use = "AdithyanA2005/nord"
+rev = "5bafa82"
+hash = "5b64f098ab4b867de90561685c8f9b32"
+
+[[flavor.deps]]
+use = "Mintass/rose-pine-moon"
+rev = "94385fe"
+hash = "edbe0dfb5db8ff37281dba62adc7e750"
+
+[[flavor.deps]]
+use = "yazi-rs/flavors:catppuccin-mocha"
+rev = "4c8d706"
+hash = "57d33c9c6107017bf8afc8df186356c5"
+
+[[flavor.deps]]
+use = "yazi-rs/flavors:catppuccin-macchiato"
+rev = "4c8d706"
+hash = "24f465f7b5df0a91b8e7190d926f2bc2"
+
+[[flavor.deps]]
+use = "CT-66/onedark-pro"
+rev = "dac52cb"
+hash = "1c88b1f3e403016e68ee88f3c47e5c4"

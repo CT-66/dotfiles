@@ -319,6 +319,8 @@ apps=(
     pyright
     bash-language-server
     # neru
+    yazi
+    rich-cli
 )
 
 # for app in "${apps[@]}"; do

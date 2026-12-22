@@ -238,3 +238,26 @@ if exists('g:started_by_firenvim')
         autocmd BufEnter * setlocal nofoldenable
     augroup END
 endif
+
+" neovide
+if exists("g:neovide")
+    set guifont=CaskaydiaCove\ Nerd\ Font:h12
+    let g:neovide_floating_blur_amount_x = 2.0
+    let g:neovide_floating_blur_amount_y = 2.0
+    let g:neovide_floating_shadow = v:true
+    let g:neovide_floating_z_height = 10
+    let g:neovide_light_angle_degrees = 45
+    let g:neovide_light_radius = 5
+
+    let g:neovide_confirm_quit = v:true
+    let g:neovide_cursor_animate_command_line = v:false
+    set title
+      set titlestring=%{expand('%:t')\ !=\ ''\ ?\ expand('%:p:h:t')\ .\ '/'\ .\ expand('%:t')\ .\ (&modified\ ?\ '\ [+]'\ :\ '')\ .\ '\ -\ Neovide'\ :\ 'Neovide'}
+
+    set guicursor=n-v-c-sm:block-Cursor,i-ci-ve:ver25-Cursor,r-cr-o:hor20-Cursor
+
+    augroup NeovideCursorColor
+    autocmd!
+    autocmd ColorScheme,VimEnter * highlight Cursor guifg=#222436 guibg=#528BFF | let &guicursor = &guicursor
+    augroup END
+endif

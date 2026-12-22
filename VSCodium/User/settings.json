@@ -161,9 +161,9 @@
         "borderColor": "white",
         "borderRadius": "5px"
     },
-    // "oneDarkPro.italic": false,
+    "oneDarkPro.italic": false,
     // "oneDarkPro.bold": true,
-    "oneDarkPro.italic": true,
+    // "oneDarkPro.italic": true,
     "oneDarkPro.bold": true,
     // "oneDarkPro.editorTheme": "oneDarkPro",
     "oneDarkPro.editorTheme": "One Dark Pro",

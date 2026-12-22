@@ -65,6 +65,7 @@ dirs=(
     Redemption
     luciole
     neru
+    yazi
 )
 
  if [ -d ~/.config ]; then
