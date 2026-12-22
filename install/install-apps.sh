@@ -321,6 +321,7 @@ apps=(
     # neru
     yazi
     rich-cli
+    python-pymupdf
 )
 
 # for app in "${apps[@]}"; do

@@ -32,6 +32,8 @@ prepend_previewers = [
     { url = "*.rst", run = "rich-preview"}, 
     { url = "*.ipynb", run = "rich-preview"},
     { url = "*.json", run = "rich-preview"},
+    {mime = "application/epub+zip", run = "epub-preview"}
+
 ]
 
 [[plugin.prepend_fetchers]]

@@ -5,3 +5,38 @@
 # dark="nord"
 # dark = "catppuccin-macchiato"
 dark="onedark-pro"
+
+
+[indicator]
+padding = { open = "█", close = "█" }
+# padding = { open = " ", close = " " }
+
+[status]
+sep_left  = { open = "", close = "" }
+sep_right = { open = "", close = "" }
+
+[tabs]
+sep_inner = { open = "", close = "" }
+sep_outer = { open = "", close = "" }
+
+
+[icon]
+prepend_dirs = [
+  { name = ".config",     text = "" },
+  { name = ".git",        text = "" },
+  { name = ".mozilla",    text = "" },
+  { name = ".vscode",     text = "" },
+  { name = ".vscode-oss", text = "" },
+  { name = ".Trash",      text = "󰆴" },
+  { name = "Trash",       text = "󰆴" },
+  { name = "arch",        text = "󰣇" },
+  { name = "Books",       text = "" },
+  { name = "Code",        text = "" },
+  { name = "Desktop",     text = "" },
+  { name = "Documents",   text = "" },
+  { name = "Downloads",   text = "" },
+  { name = "Dotfiles",    text = "" },
+  { name = "Music",       text = "" },
+  { name = "Pictures",    text = "󰋩" },
+  { name = "Videos",      text = "" },
+]

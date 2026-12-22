@@ -98,6 +98,26 @@ use = "imsi32/yatline"
 rev = "dc44b73"
 hash = "fa488655544e367e5439a9748d28519e"
 
+[[plugin.deps]]
+use = "tr1v3r/epub-preview"
+rev = "a85920b"
+hash = "586c5c8c13a6cb89cd66713f65ec7c31"
+
+[[plugin.deps]]
+use = "macydnah/office"
+rev = "41ebef8"
+hash = "5805affd3ae8adcb3c72b6997d21c0a6"
+
+[[plugin.deps]]
+use = "walldmtd/confirm-open"
+rev = "ddd7ed4"
+hash = "d1954a088fc0b548cbbe7209eb6ae431"
+
+[[plugin.deps]]
+use = "dedukun/relative-motions"
+rev = "a603d9e"
+hash = "e02a788e5b8ae0fb47fd0193dda589cc"
+
 [[flavor.deps]]
 use = "AdithyanA2005/nord"
 rev = "5bafa82"
