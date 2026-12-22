@@ -15,19 +15,19 @@ Status:children_add(function(self)
 end, 3300, Status.LEFT)
 
 -- show user/group of files in status bar
-Status:children_add(function()
-	local h = cx.active.current.hovered
-	if not h or ya.target_family() ~= "unix" then
-		return ""
-	end
+-- Status:children_add(function()
+-- 	local h = cx.active.current.hovered
+-- 	if not h or ya.target_family() ~= "unix" then
+-- 		return ""
+-- 	end
 
-	return ui.Line {
-		ui.Span(ya.user_name(h.cha.uid) or tostring(h.cha.uid)):fg("magenta"),
-		":",
-		ui.Span(ya.group_name(h.cha.gid) or tostring(h.cha.gid)):fg("magenta"),
-		" ",
-	}
-end, 500, Status.RIGHT)
+-- 	return ui.Line {
+-- 		ui.Span(ya.user_name(h.cha.uid) or tostring(h.cha.uid)):fg("magenta"),
+-- 		":",
+-- 		ui.Span(ya.group_name(h.cha.gid) or tostring(h.cha.gid)):fg("magenta"),
+-- 		" ",
+-- 	}
+-- end, 500, Status.RIGHT)
 
 -- close-and-restore-tab.yazi
 require("close-and-restore-tab"):setup()
@@ -41,22 +41,25 @@ require("git"):setup {
 -- glyphmark.yazi
 require("glyphmark"):setup()
 
--- sduf.yazi
-require("sduf"):setup({
--- border_open     = "",       -- left cap of the bar
---   border_close    = "",       -- right cap of the bar
-    border_open     = "█",       -- left cap of the bar
-    border_close    = "█",       -- right cap of the bar
+-- -- sduf.yazi
+-- require("sduf"):setup({
+-- -- border_open     = "",       -- left cap of the bar
+-- --   border_close    = "",       -- right cap of the bar
+--     border_open     = "█",       -- left cap of the bar
+--     border_close    = "█",       -- right cap of the bar
 
-  margin          = " ",       -- padding around the meter
-  position        = 9999,      -- status bar priority
-  filled_bg        = "#98c379", -- bar color 
-  filled_bg_warn   = "#e5c07b", -- bar color when usage >= warn_at 
-  filled_bg_danger = "#e06c75", -- bar color when usage >= danger_at
-  unfilled_bg      = "#3e4452", -- empty part of the bar 
-  text_fg          = "#282c34", -- bar text color 
-  error_fg         = "#be5046", -- color of the "Disk: ??" fallback 
-})
+--   margin          = " ",       -- padding around the meter
+--   position        = 9999,      -- status bar priority
+--   filled_bg        = "#98c379", -- bar color 
+--   filled_bg_warn   = "#e5c07b", -- bar color when usage >= warn_at 
+--   filled_bg_danger = "#e06c75", -- bar color when usage >= danger_at
+--   unfilled_bg      = "#3e4452", -- empty part of the bar 
+--   text_fg          = "#282c34", -- bar text color 
+--   error_fg         = "#be5046", -- color of the "Disk: ??" fallback 
+-- })
+
+-- diskfree.yazi
+require("diskfree"):setup()
 
 -- detailed.yazi
 require("detailed"):setup()
@@ -70,16 +73,15 @@ require("detailed"):setup()
 
 
 -- statusbar stuff
-
 -- 1. Remove LEFT defaults (1-3)
 Status:children_remove(1, Status.LEFT)
 Status:children_remove(2, Status.LEFT)
 Status:children_remove(3, Status.LEFT)
 
 -- 2. Remove RIGHT defaults (4 = perms, 5 = percent or owner, 7 = position)
-Status:children_remove(4, Status.RIGHT)
-Status:children_remove(5, Status.RIGHT)
-Status:children_remove(7, Status.RIGHT)
+for _, id in ipairs({ 4, 5, 6, 7, 8 }) do
+	Status:children_remove(id, Status.RIGHT)
+end
 
 -- 3. LEFT [100]: Cached string calculations + fresh ui.Line every frame
 local perm_colors = {
@@ -190,10 +192,23 @@ Status:children_add(function()
 	return ui.Span(" sum: " .. cached_sum_str .. "  "):fg("blue")
 end, 1000, Status.RIGHT)
 
--- 5. RIGHT [10100] (after sduf at 9999): Plain page number
+-- 5. RIGHT [10100] (after sduf at 9999): Plain page number + percentage (Top / Bot / All / %)
 Status:children_add(function()
 	local cur = cx.active.current
 	local total = #cur.files
-	local idx = total > 0 and (cur.cursor + 1) or 0
-	return ui.Span(string.format("  %d/%d ", idx, total)):fg("white")
+	if total == 0 then
+		return ui.Span("  0/0  All "):fg("white")
+	end
+
+	local idx = cur.cursor + 1
+	local pct
+	if idx == 1 then
+		pct = "Top"
+	elseif idx == total then
+		pct = "Bot"
+	else
+		pct = math.floor(idx * 100 / total) .. "%"
+	end
+
+	return ui.Span(string.format("  %d/%d  %s ", idx, total, pct)):fg("white")
 end, 10100, Status.RIGHT)
