@@ -1,6 +1,6 @@
 [Desktop Entry]
-Exec=neru idle
-Name=Neru Idle
+Exec=neru grid
+Name=Neru Grid
 NoDisplay=true
 StartupNotify=false
 Type=Application

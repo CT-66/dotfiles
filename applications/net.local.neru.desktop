@@ -1,6 +1,6 @@
 [Desktop Entry]
 Exec=neru recursive_grid
-Name=Neru Grid
+Name=Neru Recursive Grid
 NoDisplay=true
 StartupNotify=false
 Type=Application
